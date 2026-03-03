@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
-    public GameObject enemyPrefab;
+    [SerializeField] BaseBrick[] brickPrefabs;
     public Player player;
 
     [SerializeField] float spawnRate;
@@ -26,11 +26,13 @@ public class GameManager : MonoBehaviour
     {
         float randomX = Random.Range(0f, 1f);
 
+        int randomBrickIndex = Random.Range(0, 2);
+
         Vector2 viewPortPos = new Vector2(randomX, 1f);
 
         Vector2 worldPos = Camera.main.ViewportToWorldPoint(viewPortPos);
 
-        Instantiate(enemyPrefab, worldPos, Quaternion.identity);
+        Instantiate(brickPrefabs[randomBrickIndex], worldPos, Quaternion.identity);
 
         score++;
 
@@ -41,7 +43,7 @@ public class GameManager : MonoBehaviour
 
     void StartSpawning()
     {
-        InvokeRepeating("spawnEnemy", 0.5f, spawnRate);
+        InvokeRepeating("spawnEnemy", 0.5f, spawnRate); 
     }
 
     private void Update()

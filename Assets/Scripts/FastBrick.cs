@@ -1,8 +1,15 @@
 using UnityEngine;
 
-public class Enemy : MonoBehaviour
+public class FastBrick : BaseBrick
 {
-void Update()
+
+    void Awake()
+    {
+        gravityScale = 2f;
+    }
+
+    // Update is called once per frame
+    void Update()
     {
         Vector3 viewportPos = Camera.main.WorldToViewportPoint(transform.position);
 

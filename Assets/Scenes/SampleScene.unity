@@ -1007,7 +1007,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fee137cd1e75a4eacb68a67f310daf78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyPrefab: {fileID: 3279583198298020644, guid: c967d741defc34be2a257d8fe11a6387, type: 3}
+  brickPrefabs:
+  - {fileID: 4896646356603040788, guid: c967d741defc34be2a257d8fe11a6387, type: 3}
+  - {fileID: 5451115349778684509, guid: f83bff15b2c3a46b79d9a52b9f2b948c, type: 3}
   player: {fileID: 1159519474}
   spawnRate: 1
   scoreText: {fileID: 1510195799}
@@ -1134,7 +1136,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 17.854225, w: 0}
+  m_margin: {x: 0, y: 0, z: -111.779884, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
