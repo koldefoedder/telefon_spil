@@ -58,6 +58,7 @@ public class Player : MonoBehaviour
             attributes.dodgerHealth -= 20;
             Debug.Log ("Dodger Health: " + attributes.dodgerHealth);
             collision.gameObject.SetActive(false);
+            Handheld.Vibrate(); 
 
             if (attributes.dodgerHealth <= 0)
             {

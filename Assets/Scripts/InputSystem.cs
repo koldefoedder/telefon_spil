@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class InputSystem : MonoBehaviour
 {
+
     public bool IsPressing(out Vector2 screenPos)
     {
         screenPos = Vector2.zero;
