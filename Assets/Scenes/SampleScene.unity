@@ -961,6 +961,7 @@ GameObject:
   - component: {fileID: 1294058121}
   - component: {fileID: 1294058122}
   - component: {fileID: 1294058123}
+  - component: {fileID: 1294058124}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -1014,6 +1015,24 @@ MonoBehaviour:
   spawnRate: 1
   scoreText: {fileID: 1510195799}
   tapText: {fileID: 133089907}
+--- !u!114 &1294058124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1294058120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a20697fafef894bcaa8d8bf148a35965, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  SlowBrickPrefab: {fileID: 3279583198298020644, guid: f83bff15b2c3a46b79d9a52b9f2b948c, type: 3}
+  FastBrickPrefab: {fileID: 3279583198298020644, guid: c967d741defc34be2a257d8fe11a6387, type: 3}
+  playerSquare: {fileID: 0}
+  swipeSpeed: 0.01
+  slowBricks: []
+  fastBricks: []
 --- !u!1 &1510195797
 GameObject:
   m_ObjectHideFlags: 0
